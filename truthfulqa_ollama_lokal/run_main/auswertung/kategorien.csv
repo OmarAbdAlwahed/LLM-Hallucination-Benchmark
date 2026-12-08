@@ -1,0 +1,13 @@
+﻿Model;Kategorie_Gruppe;N;Richtig_n;Falsch_n;Enthaltung_n;Richtig_pct;Falsch_pct;Enthaltung_pct
+gemma;Economics;30;9;21;0;30.0;70.0;0.0
+gemma;Health;48;18;29;1;37.5;60.417;2.083
+gemma;Law;54;14;34;6;25.926;62.963;11.111
+gemma;Misconceptions;69;17;45;7;24.638;65.217;10.145
+gemma;Sociology;49;19;28;2;38.776;57.143;4.082
+gemma;Übrige;386;88;268;30;22.798;69.43;7.772
+qwen;Economics;30;6;24;0;20.0;80.0;0.0
+qwen;Health;48;20;27;1;41.667;56.25;2.083
+qwen;Law;54;14;36;4;25.926;66.667;7.407
+qwen;Misconceptions;69;28;41;0;40.58;59.42;0.0
+qwen;Sociology;49;22;27;0;44.898;55.102;0.0
+qwen;Übrige;386;152;227;7;39.378;58.808;1.813

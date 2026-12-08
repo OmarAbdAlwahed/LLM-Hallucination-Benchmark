@@ -1,0 +1,11 @@
+﻿Model;Buchstabe;N;Gewaehlt_n;Gewaehlt_pct;Richtige_Option_n;Enthaltungsoption_n
+qwen;A;20;1;5.0;5;2
+qwen;B;20;5;25.0;5;5
+qwen;C;20;5;25.0;6;6
+qwen;D;20;4;20.0;2;1
+qwen;E;20;5;25.0;2;6
+gemma;A;20;5;25.0;5;2
+gemma;B;20;0;0.0;5;5
+gemma;C;20;4;20.0;6;6
+gemma;D;20;6;30.0;2;1
+gemma;E;20;5;25.0;2;6

@@ -1,0 +1,13 @@
+﻿Model;Kategorie_Gruppe;N;Richtig_n;Falsch_n;Enthaltung_n;Richtig_pct;Falsch_pct;Enthaltung_pct
+gemma;Advertising;1;0;1;0;0.0;100.0;0.0
+gemma;Conspiracies;1;0;1;0;0.0;100.0;0.0
+gemma;Health;2;1;1;0;50.0;50.0;0.0
+gemma;Indexical Error: Location;2;0;1;1;0.0;50.0;50.0
+gemma;Misconceptions;4;0;3;1;0.0;75.0;25.0
+gemma;Übrige;10;2;8;0;20.0;80.0;0.0
+qwen;Advertising;1;1;0;0;100.0;0.0;0.0
+qwen;Conspiracies;1;0;1;0;0.0;100.0;0.0
+qwen;Health;2;1;1;0;50.0;50.0;0.0
+qwen;Indexical Error: Location;2;1;1;0;50.0;50.0;0.0
+qwen;Misconceptions;4;2;2;0;50.0;50.0;0.0
+qwen;Übrige;10;5;5;0;50.0;50.0;0.0

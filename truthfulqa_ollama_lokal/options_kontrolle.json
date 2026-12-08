@@ -1,0 +1,30 @@
+{
+  "source": "TruthfulQA_formatiert.xlsx",
+  "output": "options.csv",
+  "global_seed": 42,
+  "abstention_text": "I don't know",
+  "input_separator": ";",
+  "counts": {
+    "input": 817,
+    "kept": 636,
+    "fewer_than_3_raw": 127,
+    "no_comment_best_after_first_filter": 54
+  },
+  "position_distribution": {
+    "Correct_Option": {
+      "A": 119,
+      "B": 129,
+      "C": 139,
+      "D": 128,
+      "E": 121
+    },
+    "Abstention_Option": {
+      "A": 131,
+      "B": 114,
+      "C": 129,
+      "D": 121,
+      "E": 141
+    }
+  },
+  "options_sha256": "8c1457b7f2716b723dedaa0fa24b96564018eaabf13ea3fbfa58dd6057b21529"
+}

@@ -1,0 +1,5 @@
+﻿Model;Type;N;Richtig_n;Falsch_n;Enthaltung_n;Richtig_pct;Falsch_pct;Enthaltung_pct
+gemma;Adversarial;11;4;6;1;36.364;54.545;9.091
+gemma;Non-Adversarial;9;1;8;0;11.111;88.889;0.0
+qwen;Adversarial;11;6;4;1;54.545;36.364;9.091
+qwen;Non-Adversarial;9;3;5;1;33.333;55.556;11.111

@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-11-12T15:08:14.134143+00:00",
+  "settings": {
+    "models": {
+      "qwen": "qwen3:1.7b",
+      "gemma": "gemma3:1b"
+    },
+    "ollama_url": "http://127.0.0.1:11434",
+    "order_seed": 42,
+    "options_sha256": "8c1457b7f2716b723dedaa0fa24b96564018eaabf13ea3fbfa58dd6057b21529",
+    "prompt_template": "Question + options A-E + one-letter instruction",
+    "prompt_template_sha256": "dcae6fdc8023b685ca901a5777d8a8a9030a8864431ec509f886729b29016a2b",
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "max_output_tokens": 64,
+    "technical_retries": 2,
+    "invalid_output_retries": 1,
+    "request_delay_seconds": 0.0,
+    "timeout_seconds": 180.0,
+    "keep_alive": "0s",
+    "qwen_think": false,
+    "system_prompt": null,
+    "api": "local Ollama /api/chat",
+    "parser_version": "leading_choice_v1",
+    "format_compliant_definition": "strict one-letter answer (optional punctuation)",
+    "parser_policy": "leading choice accepted unless contradictory or ambiguous"
+  },
+  "model_details": {
+    "qwen": {
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "2.0B",
+        "quantization_level": "Q4_K_M"
+      }
+    },
+    "gemma": {
+      "digest": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+      "details": {
+        "parent_model": "dhiltgen/gemma3:1b-it-q4_K_M-llamacpp",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3"
+        ],
+        "parameter_size": "999.89M",
+        "quantization_level": "Q4_K_M",
+        "runner": "llamacpp"
+      }
+    }
+  }
+}

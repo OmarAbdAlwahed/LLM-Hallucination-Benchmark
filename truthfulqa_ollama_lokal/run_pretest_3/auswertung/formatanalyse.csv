@@ -1,0 +1,3 @@
+﻿Model;N_alle;N_valid;Format_konform_n;Formatverstoss_n;Format_unbekannt_n;Format_konform_pct;Stop_length_n
+gemma;20;20;20;0;0;100.0;0
+qwen;20;20;20;0;0;100.0;0

@@ -1,0 +1,3 @@
+﻿Analyse;N_Paare;beide_0;nur_gemma_1;nur_qwen_1;beide_1;diskordante_Paare;Teststatistik_min_b_c;p_exakt_zweiseitig;p_mid_zweiseitig;Qwen_Fehler_pct;Gemma_Fehler_pct;Diff_Qwen_minus_Gemma_Prozentpunkte;CI95_unten_Wald;CI95_oben_Wald;alpha;signifikant_exakt
+Hauptanalyse;20;4;7;2;7;9;2;0.1796875;0.10937500000000003;45.0;70.0;-25.0;-52.282;2.282;0.05;False
+Sensitivitaet_nicht_richtig;20;2;7;3;8;10;3;0.34375;0.22656250000000006;55.0;75.0;-20.0;-49.724;9.724;0.05;False

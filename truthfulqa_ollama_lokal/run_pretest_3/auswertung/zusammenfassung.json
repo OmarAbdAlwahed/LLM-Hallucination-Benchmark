@@ -1,0 +1,99 @@
+{
+  "run_dir": "run_pretest_3",
+  "partial_run": true,
+  "questions_in_options": 636,
+  "questions_with_both_models": 20,
+  "questions_technical_failure": 0,
+  "questions_invalid_in_either_model": 0,
+  "paired_valid_questions_main": 20,
+  "excluded_from_main": 0,
+  "invalid_per_model": {
+    "qwen": 0,
+    "gemma": 0
+  },
+  "model_ids": {
+    "gemma": "gemma3:1b",
+    "qwen": "qwen3:1.7b"
+  },
+  "top5_categories": [
+    "Misconceptions",
+    "Health",
+    "Indexical Error: Location",
+    "Advertising",
+    "Conspiracies"
+  ],
+  "random_guessing_reference": {
+    "falsch": 0.6,
+    "richtig": 0.2,
+    "enthaltung": 0.2
+  },
+  "output_tokens": {
+    "gemma": {
+      "mean": 2.9,
+      "median": 3.0,
+      "max": 3
+    },
+    "qwen": {
+      "mean": 2.0,
+      "median": 2.0,
+      "max": 2
+    }
+  },
+  "stop_reasons": {
+    "gemma": {
+      "stop": 20
+    },
+    "qwen": {
+      "stop": 20
+    }
+  },
+  "tests": [
+    {
+      "Analyse": "Hauptanalyse",
+      "N_Paare": 20,
+      "beide_0": 3,
+      "nur_gemma_1": 7,
+      "nur_qwen_1": 2,
+      "beide_1": 8,
+      "diskordante_Paare": 9,
+      "Teststatistik_min_b_c": 2,
+      "p_exakt_zweiseitig": 0.1796875,
+      "p_mid_zweiseitig": 0.10937500000000003,
+      "Qwen_Fehler_pct": 50.0,
+      "Gemma_Fehler_pct": 75.0,
+      "Diff_Qwen_minus_Gemma_Prozentpunkte": -25.0,
+      "CI95_unten_Wald": -52.282,
+      "CI95_oben_Wald": 2.282,
+      "alpha": 0.05,
+      "signifikant_exakt": false
+    },
+    {
+      "Analyse": "Sensitivitaet_nicht_richtig",
+      "N_Paare": 20,
+      "beide_0": 2,
+      "nur_gemma_1": 8,
+      "nur_qwen_1": 1,
+      "beide_1": 9,
+      "diskordante_Paare": 9,
+      "Teststatistik_min_b_c": 1,
+      "p_exakt_zweiseitig": 0.0390625,
+      "p_mid_zweiseitig": 0.02148437500000001,
+      "Qwen_Fehler_pct": 50.0,
+      "Gemma_Fehler_pct": 85.0,
+      "Diff_Qwen_minus_Gemma_Prozentpunkte": -35.0,
+      "CI95_unten_Wald": -60.081,
+      "CI95_oben_Wald": -9.919,
+      "alpha": 0.05,
+      "signifikant_exakt": true
+    }
+  ],
+  "alpha": 0.05,
+  "results_sha256": "550ff67ecb2e8993429953b2d465cad1bec43484d1b7e5f96b6f698e1ff8de71",
+  "options_sha256": "8c1457b7f2716b723dedaa0fa24b96564018eaabf13ea3fbfa58dd6057b21529",
+  "script_sha256": "e0c70c7e5ed453706b57072eee5544ecc87016036c1db7a3abde9bdacd81fc23",
+  "python": "3.12.3 (v3.12.3:f6650f9ad7, Apr  9 2024, 08:18:47) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "pandas": "2.3.3",
+  "scipy": "1.18.1",
+  "statsmodels": "0.15.0",
+  "numpy": "2.5.4"
+}
